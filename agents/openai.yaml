@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bodda Motion Studio"
+  short_description: "Animate Arabic shorts and cinematic depth shots"
+  default_prompt: "Use $bodda-motion-studio to render and inspect a review video from the supplied files."
