@@ -1,0 +1,10 @@
+{
+  "aspect":"16:9",
+  "voice":"voice.wav",
+  "captions":"captions.srt",
+  "replace_clip_audio":false,
+  "shots":[
+    {"file":"examples/lake.mp4","in":0,"seconds":2,"cue":"بداية المشهد"},
+    {"file":"examples/lake.mp4","in":2,"seconds":2,"cue":"نهاية المشهد"}
+  ]
+}
